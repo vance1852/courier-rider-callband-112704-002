@@ -1,0 +1,27 @@
+{
+  "band": {
+    "boot_counter": 16,
+    "type": "button"
+  },
+  "E": {
+    "zones": [
+      "east",
+      "east-gate"
+    ]
+  },
+  "W": {
+    "zones": [
+      "west",
+      "east-gate"
+    ]
+  },
+  "desk": {
+    "kind": "roster"
+  },
+  "night": {
+    "kind": "terminal"
+  },
+  "rover": {
+    "kind": "terminal"
+  }
+}

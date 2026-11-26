@@ -1,0 +1,41 @@
+{
+  "zone_ttl": 45,
+  "timeout_s": 35,
+  "roster": {
+    "night": {
+      "zones": [
+        "east"
+      ],
+      "hours": [
+        0,
+        180
+      ]
+    },
+    "rover": {
+      "zones": [
+        "east",
+        "west",
+        "east-gate"
+      ],
+      "hours": [
+        0,
+        350
+      ]
+    }
+  },
+  "permissions": {
+    "v1": {
+      "zone": [
+        "night",
+        "rover"
+      ],
+      "backup": "rover"
+    },
+    "v2": {
+      "zone": [
+        "rover"
+      ],
+      "backup": "rover"
+    }
+  }
+}

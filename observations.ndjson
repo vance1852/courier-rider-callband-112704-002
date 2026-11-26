@@ -1,0 +1,14 @@
+{"seq": 1, "device": "desk", "kind": "allow", "at": 0, "version": "v1", "worn": "band"}
+{"seq": 2, "device": "E", "kind": "radio", "radio_at": 100, "arrived": 110, "worn": "band", "boot": 2, "counter": 1, "button": "help", "zone": "east", "level": 4}
+{"seq": 3, "device": "W", "kind": "radio", "radio_at": 101, "arrived": 111, "worn": "band", "boot": 2, "counter": 1, "button": "help", "zone": "east-gate", "level": 3}
+{"seq": 4, "device": "night", "kind": "claim", "at": 115, "boot": 2, "call": 1, "case": "case-A"}
+{"seq": 5, "device": "desk", "kind": "off_duty", "at": 121, "console": "night"}
+{"seq": 6, "device": "desk", "kind": "allow", "at": 123, "version": "v2", "worn": "band"}
+{"seq": 7, "device": "E", "kind": "radio", "radio_at": 124, "arrived": 125, "worn": "band", "boot": 3, "counter": 1, "button": "help", "zone": "east", "level": 4}
+{"seq": 8, "device": "W", "kind": "radio", "radio_at": 105, "arrived": 130, "worn": "band", "boot": 2, "counter": 2, "button": "cancel", "target": {"boot": 2, "counter": 1}, "zone": "west", "level": 8}
+{"seq": 9, "device": "E", "kind": "radio", "radio_at": 126, "arrived": 132, "worn": "band", "boot": 3, "counter": 2, "button": "selfcheck", "zone": "east", "level": 5}
+{"seq": 10, "device": "rover", "kind": "claim", "at": 133, "boot": 3, "call": 1, "case": "case-B"}
+{"seq": 11, "device": "E", "kind": "radio", "radio_at": 127, "arrived": 134, "worn": "band", "boot": 3, "counter": 1, "button": "help", "zone": "east", "level": 4}
+{"seq": 12, "device": "night", "kind": "contact", "at": 143, "boot": 2, "call": 1, "case": "case-A", "ref": "desk-contact1", "result": "checked"}
+{"seq": 13, "device": "rover", "kind": "locate", "at": 144, "case": "case-B", "zone": "east-gate", "source": "onsite"}
+{"seq": 14, "device": "rover", "kind": "contact", "at": 147, "boot": 3, "call": 1, "case": "case-B", "ref": "desk-contact2", "result": "checked"}
